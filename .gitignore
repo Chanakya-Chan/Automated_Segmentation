@@ -1,0 +1,4 @@
+.gradio
+.env
+*.log
+__pycache__/

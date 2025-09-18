@@ -1,0 +1,19 @@
+pandas
+numpy
+
+polars
+openpyxl
+fastexcel
+pyarrow
+gradio
+
+matplotlib
+seaborn
+seaborn-polars
+
+scikit-learn
+scipy
+logging
+exception
+typing
+# mrmr
